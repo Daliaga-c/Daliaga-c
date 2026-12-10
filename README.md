@@ -19,7 +19,7 @@ Estudiante de **7.º ciclo de Ingeniería de Computación y Sistemas** en la **U
 
 - Monitoreo, correlación de eventos y respuesta ante alertas en **SIEM (Wazuh)** integrando analítica e **IA** para triaje.
 - Administración de identidades, accesos y entornos corporativos en **Active Directory (AD DS)**, **Microsoft Entra ID (RBAC)** y **Azure (IaaS)**.
-- Automatización, bases de datos y desarrollo con **Python**, **PowerShell**, **SQL Server (T-SQL)** y **C# / .NET**.
+- Automatización, bases de datos y desarrollo con **Python**, **PowerShell** y **SQL Server (T-SQL)**.
 - **Inglés Avanzado (C1)** · En búsqueda de **prácticas preprofesionales** en Ciberseguridad (SOC), IAM o Infraestructura TI.
 
 ---
@@ -30,7 +30,7 @@ Estudiante de **7.º ciclo de Ingeniería de Computación y Sistemas** en la **U
 | :--- | :--- |
 | **Ciberseguridad & Redes** | ![Wazuh SIEM](https://img.shields.io/badge/-Wazuh_SIEM-1E293B?style=flat-square) ![CyberSOC](https://img.shields.io/badge/-CyberSOC_%26_Triaje-1E293B?style=flat-square) ![Detección de Anomalías](https://img.shields.io/badge/-Detecci%C3%B3n_de_Anomal%C3%ADas-1E293B?style=flat-square) ![Cisco CCNA](https://img.shields.io/badge/-Redes_Cisco_(CCNA)-1E293B?style=flat-square) |
 | **IAM, Cloud & Sistemas** | ![Active Directory](https://img.shields.io/badge/-Active_Directory_(AD_DS)-1E293B?style=flat-square) ![Microsoft Entra ID](https://img.shields.io/badge/-Microsoft_Entra_ID_(RBAC)-1E293B?style=flat-square) ![Azure IaaS](https://img.shields.io/badge/-Azure_(IaaS)-1E293B?style=flat-square) ![PowerShell](https://img.shields.io/badge/-PowerShell-1E293B?style=flat-square) |
-| **Desarrollo, Datos & IA** | ![Python](https://img.shields.io/badge/-Python-1E293B?style=flat-square) ![FastAPI](https://img.shields.io/badge/-FastAPI-1E293B?style=flat-square) ![Machine Learning](https://img.shields.io/badge/-ML_%2F_SHAP_%2F_RAG-1E293B?style=flat-square) ![SQL Server](https://img.shields.io/badge/-SQL_Server_(T--SQL)-1E293B?style=flat-square) ![C# .NET](https://img.shields.io/badge/-C%23_%2F_.NET-1E293B?style=flat-square) ![React](https://img.shields.io/badge/-React-1E293B?style=flat-square) |
+| **Desarrollo, Datos & IA** | ![Python](https://img.shields.io/badge/-Python-1E293B?style=flat-square) ![FastAPI](https://img.shields.io/badge/-FastAPI-1E293B?style=flat-square) ![Machine Learning](https://img.shields.io/badge/-ML_%2F_SHAP_%2F_RAG-1E293B?style=flat-square) ![SQL Server](https://img.shields.io/badge/-SQL_Server_(T--SQL)-1E293B?style=flat-square) ![React](https://img.shields.io/badge/-React-1E293B?style=flat-square) |
 | **Procesos & Control** | ![Git](https://img.shields.io/badge/-Git-1E293B?style=flat-square) ![GitHub](https://img.shields.io/badge/-GitHub-1E293B?style=flat-square) ![BPMN](https://img.shields.io/badge/-Bizagi_(BPMN)-1E293B?style=flat-square) |
 
 ---
@@ -40,9 +40,7 @@ Estudiante de **7.º ciclo de Ingeniería de Computación y Sistemas** en la **U
 | Proyecto | Enfoque | Descripción | Stack |
 | :--- | :--- | :--- | :--- |
 | [**Sistema SOC con IA**](https://github.com/Daliaga-c/Sistema-SOC-con-IA) | Ciberseguridad & IA | Centro de Operaciones de Seguridad que integra **Wazuh SIEM**, detección de anomalías en inicios de sesión con **ML (SHAP)** y un asistente **RAG + LLM** para triaje y respuesta a incidentes. | `Python` `Wazuh` `FastAPI` `React` `ML` |
-| [**API Inteligente de Tareas y Análisis**](https://github.com/Daliaga-c/API-Inteligente-de-Tareas-y-An-lisis) | Backend & Automatización | Solución orientada a la gestión y análisis inteligente de tareas con interfaz web integrada. | `API` `Web` `Automatización` |
 | [**Pin — Promoción de Negocios**](https://github.com/Daliaga-c/Pin---App-de-Promoci-n-de-negocios) | Desarrollo Web | Plataforma web para centralizar la visibilidad comercial, reseñas y valoraciones de pequeños emprendimientos locales. | `HTML` `CSS` `JavaScript` |
-| [**Portal Académico — Matrícula**](https://github.com/Daliaga-c/Portal-Academico---Gestion-de-cursos-y-Matricula) | Software Empresarial | Aplicación orientada a la gestión estructurada de cursos, matrículas y procesos académicos. | `C#` `.NET` `SQL` |
 
 ---
 
