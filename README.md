@@ -57,9 +57,6 @@ Estudiante de **7.º ciclo de Ingeniería de Computación y Sistemas** en la **U
 
 ---
 
-### Actividad en GitHub
-
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Daliaga-c&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=8B949E&locale=es" alt="Estadísticas de GitHub de Diego Aliaga" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daliaga-c&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=8B949E&locale=es" alt="Lenguajes más usados por Diego Aliaga" />
+  <sub>Abierto a oportunidades de prácticas preprofesionales en Ciberseguridad (SOC), IAM e Infraestructura · <a href="mailto:diegoaliaga49@outlook.com.pe">diegoaliaga49@outlook.com.pe</a></sub>
 </p>
