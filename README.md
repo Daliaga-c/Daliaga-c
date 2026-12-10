@@ -53,7 +53,7 @@ Estudiante de **7.º ciclo de Ingeniería de Computación y Sistemas** en la **U
 - **Ciberseguridad: CyberSOC (CICS)** & **SQL Server: Base de Datos 2** — *Universidad Nacional de Ingeniería (UNI, 2025)*
 - **Microsoft Learn (2025):** Microsoft Entra ID (IAM), Servicios de Dominio de Active Directory (AD DS) y PowerShell, Administración e Infraestructura en Azure (IaaS)
 - **Machine Learning con Python** *(Cibertec)* & **Fundamentos de Python 1** *(Cisco / Python Institute)*
-- **Participación en Hackathon PUCP (2026)** — Desarrollo colaborativo de prototipo tecnológico bajo presión
+- **Participación en Hackathon PUCP (2026)** — Desarrollo colaborativo de prototipo tecnológico
 
 ---
 
