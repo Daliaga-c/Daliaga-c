@@ -6,8 +6,12 @@
   <a href="mailto:diegoaliaga49@outlook.com.pe">
     <img src="https://img.shields.io/badge/Email-diegoaliaga49%40outlook.com.pe-1E293B?style=flat-square&labelColor=0369A1" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Lima%2C_Per%C3%BA-1E293B?style=flat-square&labelColor=334155" alt="Ubicación: Lima, Perú" />
-  <img src="https://img.shields.io/badge/Ingl%C3%A9s-Avanzado_C1-1E293B?style=flat-square&labelColor=334155" alt="Inglés Avanzado C1" />
+  <a href="https://www.linkedin.com/in/diego-aliaga-celi-9842bb340">
+    <img src="https://img.shields.io/badge/LinkedIn-Diego_Aliaga_Celi-1E293B?style=flat-square&labelColor=0A66C2" alt="LinkedIn" />
+  </a>
+  <a href="https://usmppe-my.sharepoint.com/my?id=%2Fpersonal%2Fdiego%5Faliaga%5Fusmp%5Fpe%2FDocuments%2FCertificados&amp;ga=1&amp;share=cgrPL95MEhT0QIZ9AM612xgaEgUDbmwCOwz011PRcdo5jzmG2g&amp;lpmkr=XgjnNaV0rGQ">
+    <img src="https://img.shields.io/badge/Portafolio-Certificados-1E293B?style=flat-square&labelColor=334155" alt="Certificados" />
+  </a>
   <img src="https://img.shields.io/badge/Estado-Disponible_para_pr%C3%A1cticas-1E293B?style=flat-square&labelColor=0F766E" alt="Disponible para prácticas" />
 </p>
 
@@ -58,5 +62,5 @@ Estudiante de **7.º ciclo de Ingeniería de Computación y Sistemas** en la **U
 ---
 
 <p align="center">
-  <sub>Abierto a oportunidades de prácticas preprofesionales en Desarrollo de Software, IA y Ciberseguridad · <a href="mailto:diegoaliaga49@outlook.com.pe">diegoaliaga49@outlook.com.pe</a></sub>
+  <sub>Abierto a oportunidades de prácticas preprofesionales en Desarrollo de Software, IA y Ciberseguridad · <a href="mailto:diegoaliaga49@outlook.com.pe">diegoaliaga49@outlook.com.pe</a> · <a href="https://www.linkedin.com/in/diego-aliaga-celi-9842bb340">LinkedIn</a></sub>
 </p>
